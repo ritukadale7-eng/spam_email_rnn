@@ -1,0 +1,7 @@
+flask
+gunicorn
+numpy
+h5py
+keras
+jax
+jaxlib
